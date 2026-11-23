@@ -1,0 +1,21 @@
+README.md
+  s_f08d5e45d55e8e::t_6e1c1f34bbeeb9 1-42
+index.md
+  s_f08d5e45d55e8e::t_02429caa0b46b7 1-42
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "659af6bb34b026b050790c8143d149c228a44a3b",
+  "prompts": {},
+  "sessions": {
+    "s_f08d5e45d55e8e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ed6a7368-8614-4260-bce3-291a93efd1cf",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ramazan İkinci <ramazan.ikinci@atmosware.turkcell.com.tr>"
+    }
+  }
+}
