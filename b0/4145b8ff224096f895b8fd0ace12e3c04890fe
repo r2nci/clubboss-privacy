@@ -1,0 +1,19 @@
+support.md
+  s_4368c13530718f::t_239c03867ef995 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "b04145b8ff224096f895b8fd0ace12e3c04890fe",
+  "prompts": {},
+  "sessions": {
+    "s_4368c13530718f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "527f4341-f3ed-453a-8ced-15a19e6d6272",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Ramazan İkinci <ramazan.ikinci@atmosware.turkcell.com.tr>"
+    }
+  }
+}
